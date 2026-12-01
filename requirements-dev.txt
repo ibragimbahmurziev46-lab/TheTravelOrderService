@@ -1,0 +1,5 @@
+# Зависимости для запуска тестов. Сам сервис работает без них.
+# httpx нужен fastapi.testclient.TestClient, pytest — сам запуск тестов.
+-r requirements.txt
+pytest
+httpx
